@@ -1,0 +1,23 @@
+[project]
+name = "mesh-node-registry"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+cache_dir = "/home/runner/workspace/mesh-node-registry/./.requirements"
+boot_contracts = ["pox", "costs-v2", "bns"]
+[contracts.mesh-node-registry]
+path = "contracts/mesh-node-registry.clar"
+
+[repl]
+costs_version = 2
+parser_version = 2
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
